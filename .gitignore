@@ -1,0 +1,10 @@
+.env
+node_modules/
+dist/
+ml/data
+__pycache__/
+.venv/
+.pytest_cache/
+.ruff_cache/
+test-results/
+playwright-report/
